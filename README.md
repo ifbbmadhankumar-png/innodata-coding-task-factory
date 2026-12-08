@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # CodeForge AI – Automated Coding Task Factory
 
 **Innodata AI Hackathon Project**
@@ -52,7 +51,6 @@ GitHub: https://github.com/ifbbmadhankumar-png
 
 ## Project Status
 The analyzer, rule-based generator, API, Harbor task scaffold, Docker environment, reference solution, and two automated tests are implemented. Frontend integration and full Harbor agent execution remain future work.
-=======
 # innodata-coding-task-factory
 AI-powered Automated Coding Task Factory – Innodata AI Hackathon Project
->>>>>>> fbe22d8d304601c041b97f577165af9c841171d7
+ fbe22d8d304601c041b97f577165af9c841171d7
